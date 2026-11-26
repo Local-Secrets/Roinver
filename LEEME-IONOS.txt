@@ -1,0 +1,23 @@
+ROINVER — WEB EN 5 IDIOMAS PARA IONOS
+
+1. Sube SOLO el contenido de la carpeta web/ al directorio público del dominio. Incluye .htaccess.
+2. La dirección SEO está preparada para https://www.roinver.com. Si se elige otro dominio o se usa sin www, hay que actualizar canonical, hreflang, Open Graph, datos estructurados, sitemap y robots antes de publicar. Activa HTTPS y unifica la variante www/sin www en IONOS.
+3. La raíz abre /es/. Los cinco idiomas tienen páginas independientes: español, inglés, francés, alemán y portugués. Las secciones de la portada, los cuatro servicios y la información de privacidad están traducidos.
+
+ACTIVAR EL FORMULARIO
+
+El código de envío usa PHP 8.1 o superior y el correo de IONOS (smtp.ionos.es:465 con SSL/TLS). El destinatario es siempre fvazquez@roinver.com. El visitante aparece en Reply-To.
+
+4. Haz una copia del archivo de ejemplo que está en config-fuera-de-la-web/. Llámala roinver-mail-config.php. Rellena smtp_username y smtp_password con los datos del buzón, sin compartirlos por chat.
+5. Guarda ese archivo FUERA del directorio público: por defecto, en el directorio padre de DOCUMENT_ROOT. Alternativamente, configura la variable del servidor ROINVER_MAIL_CONFIG con su ruta absoluta. No subas el archivo con contraseña a la carpeta web/.
+6. allowed_origins debe contener las URL HTTPS reales desde las que se recibirá el formulario. Las de ejemplo son https://www.roinver.com y https://roinver.com.
+7. gateway_token puede quedarse vacío para el envío directo desde la web alojada en IONOS. Solo se necesita si se conecta también la vista privada a este receptor.
+8. Comprueba en el alojamiento final la sintaxis de ambos endpoints PHP (php -l) y realiza un envío de prueba autorizado, comprobando su recepción. El intérprete PHP no estaba disponible en el entorno de preparación y no se han usado credenciales reales ni enviado emails.
+
+Hasta tener configuración, el formulario informa que el envío está pendiente y ofrece el email de contacto; nunca confirma una entrega ficticia. El límite de 250 palabras se comprueba en el navegador y en el servidor. Se validan los campos, el origen y el consentimiento, y se incorpora un campo trampa y un límite básico de frecuencia.
+
+No hay contraseñas ni dosieres originales en el paquete. No se cambian MX ni el proveedor de correo.
+
+SEO Y REVISIÓN FINAL
+
+La web incluye títulos y descripciones traducidos, encabezados semánticos, canonical, hreflang, sitemap, robots y datos estructurados RealEstateAgent/Service. El posicionamiento no puede garantizarse; tras publicar, hay que verificar Search Console y enviar el sitemap. La información de privacidad debe revisarse con la razón social completa del titular y su configuración definitiva antes de la publicación pública.
