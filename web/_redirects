@@ -1,0 +1,4 @@
+/ /es/ 302
+/servicios/* /es/servicios/:splat 301
+/privacidad /es/privacidad/ 301
+/privacidad/ /es/privacidad/ 301

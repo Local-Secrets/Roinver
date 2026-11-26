@@ -1,1 +1,553 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.roinver.com/es/</loc></url><url><loc>https://www.roinver.com/es/servicios/intermediacion/</loc></url><url><loc>https://www.roinver.com/es/servicios/comercializacion/</loc></url><url><loc>https://www.roinver.com/es/servicios/oportunidades/</loc></url><url><loc>https://www.roinver.com/es/servicios/valor-anadido/</loc></url><url><loc>https://www.roinver.com/es/privacidad/</loc></url><url><loc>https://www.roinver.com/en/</loc></url><url><loc>https://www.roinver.com/en/services/real-estate-brokerage/</loc></url><url><loc>https://www.roinver.com/en/services/property-marketing/</loc></url><url><loc>https://www.roinver.com/en/services/opportunity-sourcing/</loc></url><url><loc>https://www.roinver.com/en/services/project-value/</loc></url><url><loc>https://www.roinver.com/en/privacy/</loc></url><url><loc>https://www.roinver.com/fr/</loc></url><url><loc>https://www.roinver.com/fr/services/intermediation-immobiliere/</loc></url><url><loc>https://www.roinver.com/fr/services/commercialisation/</loc></url><url><loc>https://www.roinver.com/fr/services/recherche-opportunites/</loc></url><url><loc>https://www.roinver.com/fr/services/valorisation-projets/</loc></url><url><loc>https://www.roinver.com/fr/confidentialite/</loc></url><url><loc>https://www.roinver.com/de/</loc></url><url><loc>https://www.roinver.com/de/leistungen/immobilienvermittlung/</loc></url><url><loc>https://www.roinver.com/de/leistungen/immobilienvermarktung/</loc></url><url><loc>https://www.roinver.com/de/leistungen/chancensuche/</loc></url><url><loc>https://www.roinver.com/de/leistungen/wertsteigerung/</loc></url><url><loc>https://www.roinver.com/de/datenschutz/</loc></url><url><loc>https://www.roinver.com/pt/</loc></url><url><loc>https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/</loc></url><url><loc>https://www.roinver.com/pt/servicos/comercializacao/</loc></url><url><loc>https://www.roinver.com/pt/servicos/pesquisa-oportunidades/</loc></url><url><loc>https://www.roinver.com/pt/servicos/valorizacao-projetos/</loc></url><url><loc>https://www.roinver.com/pt/privacidade/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.roinver.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/sektoren/bueros/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/offices/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/bureaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/bueros/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/escritorios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/sektoren/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/leistungen/chancensuche/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/opportunity-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/recherche-opportunites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/chancensuche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/pesquisa-oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/sektoren/wohnimmobilien/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/residential/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/residentiel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/wohnimmobilien/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/sektoren/einkaufszentren/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/retail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/centres-commerciaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/einkaufszentren/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/centros-comerciais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/leistungen/wertsteigerung/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/project-value/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/valorisation-projets/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/wertsteigerung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/valorizacao-projetos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/sektoren/historische-gebaeude/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/historic-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/immeubles-historiques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/historische-gebaeude/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/leistungen/immobilienvermarktung/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/property-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/commercialisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermarktung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/comercializacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/de/leistungen/immobilienvermittlung/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/real-estate-brokerage/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/intermediation-immobiliere/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermittlung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/sectors/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/sectors/retail/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/retail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/centres-commerciaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/einkaufszentren/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/centros-comerciais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/sectors/offices/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/offices/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/bureaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/bueros/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/escritorios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/sectors/residential/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/residential/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/residentiel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/wohnimmobilien/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/services/project-value/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/project-value/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/valorisation-projets/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/wertsteigerung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/valorizacao-projetos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/sectors/historic-buildings/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/historic-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/immeubles-historiques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/historische-gebaeude/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/services/property-marketing/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/property-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/commercialisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermarktung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/comercializacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/services/opportunity-sourcing/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/opportunity-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/recherche-opportunites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/chancensuche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/pesquisa-oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/en/services/real-estate-brokerage/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/real-estate-brokerage/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/intermediation-immobiliere/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermittlung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/sectores/hoteles/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/sectores/oficinas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/offices/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/bureaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/bueros/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/escritorios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/sectores/residencial/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/residential/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/residentiel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/wohnimmobilien/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/servicios/oportunidades/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/opportunity-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/recherche-opportunites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/chancensuche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/pesquisa-oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/servicios/valor-anadido/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/project-value/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/valorisation-projets/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/wertsteigerung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/valorizacao-projetos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/servicios/intermediacion/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/real-estate-brokerage/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/intermediation-immobiliere/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermittlung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/servicios/comercializacion/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/property-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/commercialisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermarktung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/comercializacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/sectores/centros-comerciales/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/retail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/centres-commerciaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/einkaufszentren/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/centros-comerciais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/sectores/edificios-historicos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/historic-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/immeubles-historiques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/historische-gebaeude/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/secteurs/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/secteurs/bureaux/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/offices/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/bureaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/bueros/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/escritorios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/secteurs/residentiel/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/residential/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/residentiel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/wohnimmobilien/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/services/commercialisation/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/property-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/commercialisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermarktung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/comercializacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/secteurs/centres-commerciaux/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/retail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/centres-commerciaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/einkaufszentren/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/centros-comerciais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/services/valorisation-projets/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/project-value/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/valorisation-projets/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/wertsteigerung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/valorizacao-projetos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/secteurs/immeubles-historiques/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/historic-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/immeubles-historiques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/historische-gebaeude/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/services/recherche-opportunites/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/opportunity-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/recherche-opportunites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/chancensuche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/pesquisa-oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/fr/services/intermediation-immobiliere/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/real-estate-brokerage/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/intermediation-immobiliere/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermittlung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/setores/hoteis/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/hoteles/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/setores/escritorios/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/offices/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/bureaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/bueros/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/escritorios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/oficinas/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/setores/residencial/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/residential/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/residentiel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/wohnimmobilien/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/residencial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/residencial/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/servicos/comercializacao/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/property-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/commercialisation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermarktung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/comercializacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/comercializacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/setores/centros-comerciais/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/retail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/centres-commerciaux/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/einkaufszentren/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/centros-comerciais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/centros-comerciales/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/setores/edificios-historicos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/sectors/historic-buildings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/secteurs/immeubles-historiques/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/sektoren/historische-gebaeude/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/setores/edificios-historicos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/edificios-historicos/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/servicos/valorizacao-projetos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/project-value/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/valorisation-projets/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/wertsteigerung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/valorizacao-projetos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/valor-anadido/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/servicos/pesquisa-oportunidades/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/opportunity-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/recherche-opportunites/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/chancensuche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/pesquisa-oportunidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/oportunidades/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.roinver.com/en/services/real-estate-brokerage/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.roinver.com/fr/services/intermediation-immobiliere/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.roinver.com/de/leistungen/immobilienvermittlung/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.roinver.com/pt/servicos/intermediacao-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/servicios/intermediacion/"/>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>
