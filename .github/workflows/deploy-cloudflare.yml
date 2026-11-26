@@ -1,0 +1,33 @@
+name: Deploy a Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: b43b8fdd6e41d5cdba99645ebd1f9a03
+      PROJECT_NAME: roinver-web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Crear el proyecto de Pages si no existe
+        run: npx --yes wrangler@3 pages project create "$PROJECT_NAME" --production-branch=main || echo "El proyecto ya existe"
+
+      - name: Publicar la carpeta web/
+        run: npx --yes wrangler@3 pages deploy web --project-name="$PROJECT_NAME" --branch=main --commit-dirty=true
