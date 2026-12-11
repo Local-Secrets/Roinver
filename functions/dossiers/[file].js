@@ -9,7 +9,7 @@
 const DOSSIERS = {
   'plan-parcial-oratori-de-dalt-encamp-andorra.pdf': {
     title: 'Plan Parcial Oratori de Dalt – Encamp (Andorra)',
-    page: 'https://www.roinver.com/es/sectores/residencial/plan-parcial-oratori-de-dalt-encamp-andorra/',
+    page: 'https://www.roinver.com/es/proyectos/plan-parcial-oratori-de-dalt-encamp-andorra/',
   },
 };
 

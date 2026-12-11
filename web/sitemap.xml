@@ -551,10 +551,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.roinver.com/es/sectores/residencial/plan-parcial-oratori-de-dalt-encamp-andorra/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/sectores/residencial/plan-parcial-oratori-de-dalt-encamp-andorra/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/sectores/residencial/plan-parcial-oratori-de-dalt-encamp-andorra/"/>
+    <loc>https://www.roinver.com/es/proyectos/plan-parcial-oratori-de-dalt-encamp-andorra/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/proyectos/plan-parcial-oratori-de-dalt-encamp-andorra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/proyectos/plan-parcial-oratori-de-dalt-encamp-andorra/"/>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.roinver.com/es/proyectos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.roinver.com/es/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.roinver.com/es/proyectos/"/>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
