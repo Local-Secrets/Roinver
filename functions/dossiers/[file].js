@@ -2,9 +2,16 @@
 // Ruta: /dossiers/<archivo>.pdf  (intercepta tanto el botón como los enlaces directos).
 //
 // Variables de entorno (Cloudflare Pages > Settings > Variables and Secrets):
-//   RESEND_API_KEY  (secreto)  Clave de API de Resend. Sin ella, la descarga funciona pero no se envía aviso.
-//   NOTIFY_FROM     Remitente verificado en Resend, p. ej. "Web Roinver <avisos@send.roinver.com>"
-//   NOTIFY_TO       Destinatario. Por defecto fvazquez@roinver.com
+//   Con Mailgun (preferente):
+//     MAILGUN_API_KEY (secreto)  Clave privada de API de Mailgun.
+//     MAILGUN_DOMAIN             Dominio de envío verificado en Mailgun, p. ej. mg.ejemplo.com
+//     MAILGUN_REGION             "eu" si el dominio está en la región europea de Mailgun; si no, vacío (US).
+//   Alternativa con Resend:
+//     RESEND_API_KEY  (secreto)
+//   Comunes:
+//     NOTIFY_FROM     Remitente, p. ej. "Web Roinver <avisos@mg.ejemplo.com>" (debe ser del dominio verificado)
+//     NOTIFY_TO       Destinatario. Por defecto fvazquez@roinver.com
+// Sin credenciales, la descarga funciona igual pero no se envía aviso.
 
 const DOSSIERS = {
   'plan-parcial-oratori-de-dalt-encamp-andorra.pdf': {
@@ -18,8 +25,9 @@ const BOT_UA = /bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp|tele
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
 async function notify(env, request, file, info) {
-  if (!env.RESEND_API_KEY || !env.NOTIFY_FROM) {
-    console.warn('Aviso de descarga no enviado: faltan RESEND_API_KEY o NOTIFY_FROM');
+  const useMailgun = env.MAILGUN_API_KEY && env.MAILGUN_DOMAIN;
+  if ((!useMailgun && !env.RESEND_API_KEY) || !env.NOTIFY_FROM) {
+    console.warn('Aviso de descarga no enviado: faltan credenciales de Mailgun/Resend o NOTIFY_FROM');
     return;
   }
   const cf = request.cf || {};
@@ -53,17 +61,30 @@ async function notify(env, request, file, info) {
 <p style="font-size:12px"><a href="${esc(info.page)}">Ver la ficha del proyecto</a></p></div>`;
   const text = rows.map(([k, v]) => `${k}: ${v}`).join('\n');
 
-  const r = await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      from: env.NOTIFY_FROM,
-      to: [env.NOTIFY_TO || 'fvazquez@roinver.com'],
-      subject: `Descarga de dossier: ${info.title} · ${lugar}`,
-      html,
-      text,
-    }),
-  });
+  const to = env.NOTIFY_TO || 'fvazquez@roinver.com';
+  const subject = `Descarga de dossier: ${info.title} · ${lugar}`;
+  let r;
+  if (useMailgun) {
+    const host = String(env.MAILGUN_REGION || '').toLowerCase() === 'eu' ? 'api.eu.mailgun.net' : 'api.mailgun.net';
+    const form = new FormData();
+    form.append('from', env.NOTIFY_FROM);
+    form.append('to', to);
+    form.append('subject', subject);
+    form.append('text', text);
+    form.append('html', html);
+    form.append('o:tag', 'descarga-dossier');
+    r = await fetch(`https://${host}/v3/${env.MAILGUN_DOMAIN}/messages`, {
+      method: 'POST',
+      headers: { Authorization: 'Basic ' + btoa(`api:${env.MAILGUN_API_KEY}`) },
+      body: form,
+    });
+  } else {
+    r = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ from: env.NOTIFY_FROM, to: [to], subject, html, text }),
+    });
+  }
   if (!r.ok) console.error('Error al enviar el aviso de descarga', r.status, await r.text());
 }
 
